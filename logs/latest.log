@@ -1,0 +1,95 @@
+[01:16:57] [ServerMain/INFO]: [bootstrap] Running Java 25 (OpenJDK 64-Bit Server VM 25.0.2+10-LTS; Microsoft Microsoft-13053558) on Linux 6.8.0-1052-azure (amd64)
+[01:16:57] [ServerMain/INFO]: [bootstrap] Loading Paper 26.1.2-74-ver/26.1.2@e4e17fc (2026-07-06T16:51:09Z) for Minecraft 26.1.2
+[01:16:58] [ServerMain/INFO]: [PluginInitializerManager] Initializing plugins...
+[01:16:59] [ServerMain/INFO]: [PluginInitializerManager] Initialized 1 plugin
+[01:16:59] [ServerMain/INFO]: [PluginInitializerManager] Bukkit plugins (1):
+ - playit-gg (0.2.0)
+[01:17:06] [ServerMain/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, profilesHost=https://api.mojang.com, name=PROD]
+[01:17:09] [ServerMain/INFO]: Loaded 1515 recipes
+[01:17:09] [ServerMain/INFO]: Loaded 1617 advancements
+[01:17:09] [ServerMain/INFO]: [ca.spottedleaf.dataconverter.minecraft.datatypes.MCTypeRegistry] Initialising converters for DataConverter...
+[01:17:10] [ServerMain/INFO]: [ca.spottedleaf.dataconverter.minecraft.datatypes.MCTypeRegistry] Finished initialising converters for DataConverter in 673.5ms
+[01:17:10] [Server thread/INFO]: Starting minecraft server version 26.1.2
+[01:17:10] [Server thread/INFO]: Loading properties
+[01:17:10] [Server thread/INFO]: This server is running Paper version 26.1.2-74-ver/26.1.2@e4e17fc (2026-07-06T16:51:09Z) (Implementing API version 26.1.2.build.74-stable)
+[01:17:10] [Server thread/INFO]: [spark] This server bundles the spark profiler. For more information please visit https://docs.papermc.io/paper/profiling
+[01:17:10] [Server thread/INFO]: Server Ping Player Sample Count: 12
+[01:17:10] [Server thread/INFO]: Using 4 threads for Netty based IO
+[01:17:11] [Server thread/INFO]: [MoonriseCommon] Paper is using 1 worker threads, 1 I/O threads
+[01:17:11] [Server thread/INFO]: Default game type: SURVIVAL
+[01:17:11] [Server thread/INFO]: Generating keypair
+[01:17:11] [Server thread/INFO]: Starting Minecraft server on *:25565
+[01:17:12] [Server thread/INFO]: Paper: Using libdeflate (Linux x86_64) compression from Velocity.
+[01:17:12] [Server thread/INFO]: Paper: Using OpenSSL 3.x.x (Linux x86_64) cipher from Velocity.
+[01:17:12] [Server thread/INFO]: [playit-gg] Loading server plugin playit-gg v0.2.0
+[01:17:12] [Server thread/INFO]: Server permissions file permissions.yml is empty, ignoring it
+[01:17:12] [Server thread/INFO]: Preparing level "world"
+[01:17:12] [Server thread/INFO]: Loading 0 persistent chunks for level 'minecraft:overworld'...
+[01:17:12] [Server thread/INFO]: Preparing spawn area: 100%
+[01:17:12] [Server thread/INFO]: Prepared spawn area in 4 ms
+[01:17:12] [Server thread/INFO]: Loading 0 persistent chunks for level 'minecraft:the_nether'...
+[01:17:12] [Server thread/INFO]: Prepared spawn area in 0 ms
+[01:17:12] [Server thread/INFO]: Loading 0 persistent chunks for level 'minecraft:the_end'...
+[01:17:12] [Server thread/INFO]: Preparing spawn area: 100%
+[01:17:12] [Server thread/INFO]: Prepared spawn area in 2 ms
+[01:17:12] [Server thread/INFO]: Done preparing level "world" (0.678s)
+[01:17:12] [Server thread/INFO]: [playit-gg] Enabling playit-gg v0.2.0
+[01:17:14] [Server thread/INFO]: [spark] Starting background profiler...
+[01:17:14] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[01:17:14] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[01:17:14] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[01:17:14] [Server thread/INFO]: ThreadedAnvilChunkStorage (world): All chunks are saved
+[01:17:14] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[01:17:14] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[01:17:14] [Server thread/INFO]: ThreadedAnvilChunkStorage: All dimensions are saved
+[01:17:14] [Server thread/INFO]: Running delayed init tasks
+[01:17:14] [Server thread/INFO]: [gg.playit.minecraft.PlayitPipelineInjector] injected playit header decoder into server channel: [id: 0xd422c1a6, L:/[0:0:0:0:0:0:0:0]:25565]
+[01:17:14] [Server thread/INFO]: [gg.playit.minecraft.PlayitBukkit] playit header decoder injected into server pipeline
+[01:17:14] [Server thread/INFO]: Done (18.388s)! For help, type "help"
+[01:17:17] [Thread-3/INFO]: [gg.playit.minecraft.PlayitKeysSetup] secret key not set, generate claim code: 3d17613e56207f42
+[01:17:17] [Thread-3/INFO]: [gg.playit.minecraft.PlayitKeysSetup] please visit: https://playit.gg/claim/3d17613e56207f42
+[01:22:29] [Thread-3/INFO]: [gg.playit.minecraft.PlayitKeysSetup] claim accepted, exchanging for secret
+[01:22:29] [Thread-3/INFO]: [gg.playit.minecraft.PlayitKeysSetup] check secret
+[01:22:29] [Thread-3/INFO]: [gg.playit.minecraft.PlayitKeysSetup] secret verified, ready to connect
+[01:22:29] [Thread-3/INFO]: [gg.playit.minecraft.PlayitManager] keys setup complete, ready to connect
+[01:22:29] [Thread-3/WARN]: [gg.playit.control.ChannelSetup] Got IO error working with :/[2602:fbaf:860:1:0:0:0:1]:5525, error : java.net.SocketException: Network is unreachable
+[01:22:30] [Thread-3/INFO]: [gg.playit.control.ChannelSetup] request queued, waiting 1 second before resend
+[01:22:31] [Thread-3/INFO]: [gg.playit.minecraft.PlayitManager] create new minecraft java tunnel
+[01:22:41] [Thread-3/INFO]: [gg.playit.minecraft.PlayitManager] found minecraft java tunnel: goods-accent.gl.joinmc.link
+[01:22:41] [Thread-3/INFO]: playit.gg: tunnel setup
+[01:22:41] [Thread-3/INFO]: playit.gg: goods-accent.gl.joinmc.link
+[01:25:51] [Server thread/INFO]: Stopping the server
+[01:25:51] [Server thread/INFO]: Stopping server
+[01:25:51] [Server thread/INFO]: [playit-gg] Disabling playit-gg v0.2.0
+[01:25:51] [Server thread/INFO]: Saving players
+[01:25:51] [Thread-3/INFO]: [gg.playit.minecraft.PlayitManager] control channel shutdown
+[01:25:51] [Server thread/INFO]: Saving worlds
+[01:25:51] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[01:25:51] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'minecraft:overworld'
+[01:25:51] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'minecraft:overworld'
+[01:25:51] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'minecraft:overworld'
+[01:25:51] [Server thread/INFO]: [ChunkHolderManager] Saved 0 block chunks, 0 entity chunks, 0 poi chunks in world 'minecraft:overworld' in 0.00s
+[01:25:51] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'minecraft:overworld'
+[01:25:51] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'minecraft:overworld'
+[01:25:51] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[01:25:51] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'minecraft:the_nether'
+[01:25:51] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'minecraft:the_nether'
+[01:25:51] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'minecraft:the_nether'
+[01:25:51] [Server thread/INFO]: [ChunkHolderManager] Saved 0 block chunks, 0 entity chunks, 0 poi chunks in world 'minecraft:the_nether' in 0.00s
+[01:25:51] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'minecraft:the_nether'
+[01:25:51] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'minecraft:the_nether'
+[01:25:51] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[01:25:51] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'minecraft:the_end'
+[01:25:51] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'minecraft:the_end'
+[01:25:51] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'minecraft:the_end'
+[01:25:51] [Server thread/INFO]: [ChunkHolderManager] Saved 0 block chunks, 0 entity chunks, 0 poi chunks in world 'minecraft:the_end' in 0.00s
+[01:25:51] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'minecraft:the_end'
+[01:25:51] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'minecraft:the_end'
+[01:25:51] [Server thread/INFO]: ThreadedAnvilChunkStorage (world): All chunks are saved
+[01:25:51] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[01:25:51] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[01:25:51] [Server thread/INFO]: ThreadedAnvilChunkStorage: All dimensions are saved
+[01:25:51] [Server thread/INFO]: Waiting for all RegionFile I/O tasks to complete...
+[01:25:51] [Server thread/INFO]: All RegionFile I/O tasks to complete
+[01:25:51] [Server thread/INFO]: [MoonriseCommon] Awaiting termination of worker pool for up to 60s...
+[01:25:51] [Server thread/INFO]: [MoonriseCommon] Awaiting termination of I/O pool for up to 60s...
